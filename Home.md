@@ -9,7 +9,8 @@ Welcome to the Tatjana wiki!
    https://forums.estimote.com/t/is-there-a-way-to-access-estimotes-via-javascript-in-browser/6069
    https://forums.estimote.com/t/using-beacons-with-websites/311
 
-3. Are there JavaScript programming examples for scann of Beacons?
-   When we understand the functionality correctly our webpage should scann for Beacons
-   but we do not need to connect to the Beacons.
+3. Are there JavaScript programming examples for the scan of Beacons?
+   When we understand correctly our webpage should scan for Beacons cyclically
+   but we do not need to connect to the Beacons,
+   because the webpage should only know near which Beacon the user is.
 
